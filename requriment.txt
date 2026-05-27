@@ -1,0 +1,14 @@
+#Non-emergency cases ML prediction Model
+#!pip install torch transformers accelerate
+
+
+#output
+Device set to use cpu
+Enter age: 15
+Enter gender: female
+Enter chief complaint: fever
+
+Most Likely Causes:
+ <|assistant|>
+    - Bacterial infection such as strep throat
+    - Viral infection such as the flu
